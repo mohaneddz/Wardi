@@ -5,6 +5,8 @@
     Welcome to Wardi! 🌟
 </h1>
 
+**Documentation:** [docs.mohaned.space/wardi](https://docs.mohaned.space/wardi)
+
 
 ## Introduction
 
